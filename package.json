@@ -1,0 +1,11 @@
+{
+  "name": "soccer-tracker",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "test-mqtt": "node test-mqtt.js"
+  },
+  "dependencies": {
+    "mqtt": "^5.3.0"
+  }
+}

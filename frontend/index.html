@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soccer Tracker</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Live Soccer Tracker</h1>
+            <div class="connection-status" id="connectionStatus">
+                <span class="status-indicator"></span>
+                <span class="status-text">Connecting...</span>
+            </div>
+        </header>
+
+        <main>
+            <section class="live-game" id="liveGame">
+                <div class="no-game">
+                    <p>No live game at the moment</p>
+                </div>
+            </section>
+
+            <section class="notifications">
+                <h2>Notifications</h2>
+                <div class="notifications-list" id="notificationsList">
+                </div>
+            </section>
+
+            <section class="recent-games">
+                <h2>Recent Games</h2>
+                <div class="games-list" id="gamesList">
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <div class="notification-toast" id="notificationToast"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>
